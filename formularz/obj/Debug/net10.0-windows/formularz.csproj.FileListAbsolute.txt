@@ -1,0 +1,16 @@
+C:\Users\MadMax\source\repos\formularz\formularz\bin\Debug\net10.0-windows\formularz.exe
+C:\Users\MadMax\source\repos\formularz\formularz\bin\Debug\net10.0-windows\formularz.deps.json
+C:\Users\MadMax\source\repos\formularz\formularz\bin\Debug\net10.0-windows\formularz.runtimeconfig.json
+C:\Users\MadMax\source\repos\formularz\formularz\bin\Debug\net10.0-windows\formularz.dll
+C:\Users\MadMax\source\repos\formularz\formularz\bin\Debug\net10.0-windows\formularz.pdb
+C:\Users\MadMax\source\repos\formularz\formularz\obj\Debug\net10.0-windows\formularz.Form1.resources
+C:\Users\MadMax\source\repos\formularz\formularz\obj\Debug\net10.0-windows\formularz.csproj.GenerateResource.cache
+C:\Users\MadMax\source\repos\formularz\formularz\obj\Debug\net10.0-windows\formularz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MadMax\source\repos\formularz\formularz\obj\Debug\net10.0-windows\formularz.AssemblyInfoInputs.cache
+C:\Users\MadMax\source\repos\formularz\formularz\obj\Debug\net10.0-windows\formularz.AssemblyInfo.cs
+C:\Users\MadMax\source\repos\formularz\formularz\obj\Debug\net10.0-windows\formularz.csproj.CoreCompileInputs.cache
+C:\Users\MadMax\source\repos\formularz\formularz\obj\Debug\net10.0-windows\formularz.dll
+C:\Users\MadMax\source\repos\formularz\formularz\obj\Debug\net10.0-windows\refint\formularz.dll
+C:\Users\MadMax\source\repos\formularz\formularz\obj\Debug\net10.0-windows\formularz.pdb
+C:\Users\MadMax\source\repos\formularz\formularz\obj\Debug\net10.0-windows\formularz.genruntimeconfig.cache
+C:\Users\MadMax\source\repos\formularz\formularz\obj\Debug\net10.0-windows\ref\formularz.dll
